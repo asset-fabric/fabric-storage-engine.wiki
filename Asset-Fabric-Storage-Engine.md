@@ -5,7 +5,7 @@ Build information is available at [CircleCI](https://circleci.com/gh/asset-fabri
 Get up to speed on how the engine works here:
 
 * [[Nodes and node properties]]
-* Node type definitions
+* [[Node type definitions]]
 * Revisions and session view consistency
 * Data partitions in the AF storage engine
 * Revision retention policies
