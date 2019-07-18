@@ -6,9 +6,9 @@ Get up to speed on how the engine works here:
 
 * [[Nodes and node properties]]
 * [[Node type definitions]]
-* Revisions and session view consistency
-* Data partitions in the AF storage engine
-* Revision retention policies
-* Authentication, authorization and security policies
-* The storage SPI and implementations
-* Attaching to remote AF storage engines
+* [[Data partitions in the AF storage engine]]
+* [[Revisions and session view consistency]]
+* [[Revision retention policies]]
+* [[Authentication, authorization and security policies]]
+* [[The storage SPI and implementations]]
+* [[Attaching to remote AF storage engines]]
